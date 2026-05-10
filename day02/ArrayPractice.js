@@ -1,0 +1,1 @@
+let elements = ["Java", 1, 2.5, true]
